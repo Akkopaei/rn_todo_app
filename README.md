@@ -16,7 +16,7 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npm run start
    ```
 
-In the output, you'll see a QR code just scan that code with the expo go app and you're ready to go to test the app. and if you prefer other ways to run the app you can run different scripts given in the package.json file. To know more about the options you can checkout these links.
+In the output, you'll see a QR code just scan that code with the **Expo Go** app and you're ready to go to test the app. and if you prefer other ways to run the app you can run different scripts given in the package.json file. To know more about the options you can checkout these links.
 
 - [development build](https://docs.expo.dev/develop/development-builds/introduction/)
 - [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
